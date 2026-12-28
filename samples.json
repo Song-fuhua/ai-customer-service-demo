@@ -1,0 +1,45 @@
+[
+  {
+    "question": "键盘还有货吗？我想买 10 把。",
+    "response": {
+      "model": "deepseek-flash",
+      "choices": [
+        {
+          "message": {"role": "assistant", "content": "键盘现有 8 把，离您需要的 10 把还差 2 把。需要我帮您联系人工客服确认补货时间吗？"},
+          "finish_reason": "stop"
+        }
+      ],
+      "usage": {"prompt_tokens": 86, "completion_tokens": 32, "total_tokens": 118}
+    }
+  },
+  {
+    "question": "鼠标现在有几只？",
+    "response": {
+      "model": "deepseek-flash",
+      "choices": [
+        {"message": {"role": "assistant", "content": "鼠标目前有 12 只。"}, "finish_reason": "stop"}
+      ],
+      "usage": {"prompt_tokens": 74, "completion_tokens": 8, "total_tokens": 82}
+    }
+  },
+  {
+    "question": "两副耳机多少钱？",
+    "response": {
+      "model": "deepseek-v4-pro",
+      "choices": [
+        {"message": {"role": "assistant", "content": "耳机每副 200 元，两副共 400 元。"}, "finish_reason": "stop"}
+      ],
+      "usage": {"prompt_tokens": 80, "completion_tokens": 16, "total_tokens": 96}
+    }
+  },
+  {
+    "question": "店里有相机吗？",
+    "response": {
+      "model": "deepseek-flash",
+      "choices": [
+        {"message": {"role": "assistant", "content": "当前清单里没有相机的信息，请联系人工客服确认。"}, "finish_reason": "stop"}
+      ],
+      "usage": null
+    }
+  }
+]
